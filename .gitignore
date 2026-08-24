@@ -1,0 +1,7 @@
+pycache/
+*.pyc
+*.log
+.env
+config.local.yaml
+.DS_Store
+venv/
