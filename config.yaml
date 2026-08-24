@@ -1,0 +1,7 @@
+host: 0.0.0.0
+port: 5000
+debug: false  # Enable this temporarily to see detailed errors
+user_agent: "PhishGuard/2.0"
+google_api_key: ""#Add your own API key
+risk_threshold: 80
+log_level: "DEBUG"  # Add this to get more detailed logs
